@@ -1,0 +1,14 @@
+Palindrome Binary
+
+class Solution:
+    def isBinaryPalindrome(self, n):
+        # Convert to binary (remove '0b')
+        binary = bin(n)[2:]
+        
+        # Check palindrome
+        if binary == binary[::-1]:
+            return True
+        else:
+            return False
+
+
